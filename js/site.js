@@ -28,7 +28,7 @@
       a.px = Math.min(window.devicePixelRatio || 1, 2, Math.sqrt((opt.budget || 5e6) / Math.max(1, a.w * a.h))) * a.q;
       cv.width = Math.round(a.w * a.px); cv.height = Math.round(a.h * a.px);
       if (opt.fit) opt.fit(a);
-      if (calm.matches || !running) paint(a, 0);
+      paint(a, 0); // resizing a canvas clears it
     };
     new ResizeObserver(a.fit).observe(cv);
     new IntersectionObserver(function (e) { a.on = e[e.length - 1].isIntersecting; if (a.on) wake(); }, { rootMargin: '60px' }).observe(cv);
