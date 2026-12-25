@@ -451,7 +451,7 @@
 
     lost: function () {
       return function (ctx, w, h, t) {
-        var s = Math.min(h / 290, w / 760), y = h - 8, gap = 190 * s;
+        var s = Math.min(h / 290, w / 860), y = h - 8, gap = 190 * s;
         [[2, -1.5], [3, -0.5], [5, 1.5]].forEach(function (q, i) { Peg.draw(ctx, Object.assign({}, Peg.JUMP[q[0]], { x: w / 2 + q[1] * gap, y: y + Peg.JUMP[q[0]].y * s, scale: s, num: String(q[0] + 1) }), { style: 'rough', seed: boil(t, i) }); });
         ctx.save(); ctx.setLineDash([9, 9]); ctx.lineWidth = 2.5; ctx.strokeStyle = '#e8452c'; ctx.strokeRect(w / 2 + gap * 0.5 - 62 * s, y - 180 * s, 124 * s, 100 * s); ctx.fillStyle = '#e8452c'; ctx.font = '400 ' + 54 * s + 'px "Yusei Magic", sans-serif'; ctx.textAlign = 'center'; ctx.fillText('5?', w / 2 + gap * 0.5, y - 112 * s); ctx.restore();
         ctx.fillStyle = Peg.INK; ctx.fillRect(0, h - 3, w, 3);

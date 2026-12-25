@@ -402,8 +402,8 @@ body:not(.home) .offer { position: fixed; top: auto; bottom: 1rem; animation-nam
 
 /* ---------- 404 ---------- */
 
-.lost { display: grid; place-items: center; min-height: 100svh; padding: 2rem; text-align: center; }
-.lost canvas { width: min(92vw, 860px); height: min(46svh, 380px); }
+.lost { display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; min-height: 100svh; padding: 2rem; text-align: center; }
+.lost canvas { width: min(100%, 860px); height: min(46svh, 380px); }
 .lost h1 { font-size: clamp(3rem, 12vw, 8rem); }
 .lost ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-top: 2rem; }
 
